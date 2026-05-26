@@ -1,11 +1,11 @@
 # Lab: Implement Password Complexity (`pam_pwquality.so`)
 
-**Series:** linux-ops-mastery — RHCSA TCP Wrappers & PAM
-**Subjects covered:** **`pam_pwquality.so`**, **`/etc/security/pwquality.conf`**, **`password-auth`** / **`system-auth`** include chains, `authselect` profiles on RHEL 9, `pwscore` / `pam_pwquality` arguments (`retry`, `minlen`, `dcredit`, `ucredit`, `lcredit`, `ocredit`)
-**Career arcs covered:** RHCSA (password policy objectives), RHCE (image hardening), SRE (credential stuffing resistance), DevOps (CIS/STIG alignment), AI (policy-as-code)
-**Prerequisite:** Lab 72 — Explore PAM Config Files
-**Time Estimate:** 30 to 45 minutes
-**Difficulty arc:** Task 1 inventory · 2–3 read pwquality.conf · 4 trace pam stack · 5 simulate failure/success · 6 capstone + restore defaults
+- **Series:** linux-ops-mastery — RHCSA TCP Wrappers & PAM
+- **Subjects covered:** **`pam_pwquality.so`**, **`/etc/security/pwquality.conf`**, **`password-auth`** / **`system-auth`** include chains, `authselect` profiles on RHEL 9, `pwscore` / `pam_pwquality` arguments (`retry`, `minlen`, `dcredit`, `ucredit`, `lcredit`, `ocredit`)
+- **Career arcs covered:** RHCSA (password policy objectives), RHCE (image hardening), SRE (credential stuffing resistance), DevOps (CIS/STIG alignment), AI (policy-as-code)
+- **Prerequisite:** Lab 72 — Explore PAM Config Files
+- **Time Estimate:** 30 to 45 minutes
+- **Difficulty arc:** Task 1 inventory · 2–3 read pwquality.conf · 4 trace pam stack · 5 simulate failure/success · 6 capstone + restore defaults
 
 ---
 
